@@ -1,5 +1,12 @@
 # 💫 About Me:
-<br>🔭 I'm currently working on building my data science portfolio and sharpening my ML skills<br>👯 I'm looking to collaborate on beginner-friendly open-source projects in ML, NLP, or data analysis<br>🤝 I'm looking for help with landing my first data science internship and growing as a developer<br>🌱 I'm currently learning deep learning, transformer models, and the math behind machine learning algorithms<br>💬 Ask me about Python, machine learning, data analysis, or how to get started in data science as a student
+Hi, I'm Bisma Munir 👋
+A passionate Data Science student focused on building real-world projects in Machine Learning, Generative AI, and Large Language Models (LLMs).
+
+🔭 Currently working on Generative AI & LLM Foundations (prompt engineering, embeddings, RAG systems)
+👯 Open to collaborating on ML, NLP, and GenAI open-source projects
+🤝 Actively seeking my first Data Science / AI internship
+🌱 Learning Deep Learning, Transformers, and LLM architectures
+💬 Ask me about Python, ML, Data Analysis, or getting started in AI
 
 
 ## 🌐 Socials:
