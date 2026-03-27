@@ -2,10 +2,10 @@
 Hi, I'm Bisma Munir 👋
 A passionate Data Science student focused on building real-world projects in Machine Learning, Generative AI, and Large Language Models (LLMs).
 
-🔭 Currently working on Generative AI & LLM Foundations (prompt engineering, embeddings, RAG systems)
-👯 Open to collaborating on ML, NLP, and GenAI open-source projects
-🤝 Actively seeking my first Data Science / AI internship
-🌱 Learning Deep Learning, Transformers, and LLM architectures
+🔭 Currently working on Generative AI & LLM Foundations (prompt engineering, embeddings, RAG systems)<br>
+👯 Open to collaborating on ML, NLP, and GenAI open-source projects<br>
+🤝 Actively seeking my first Data Science / AI internship<br>
+🌱 Learning Deep Learning, Transformers, and LLM architectures<br>
 💬 Ask me about Python, ML, Data Analysis, or getting started in AI
 
 
@@ -18,5 +18,8 @@ A passionate Data Science student focused on building real-world projects in Mac
 
 ---
 [![](https://visitcount.itsvg.in/api?id=Bisma474&icon=0&color=0)](https://visitcount.itsvg.in)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=Bisma474...)  ← General stats
+![](https://nirzak-streak-stats.vercel.app/?user=Bisma474...)         ← Streak stats
+![](https://github-readme-stats.vercel.app/api/top-langs/...)         ← Top languages
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
