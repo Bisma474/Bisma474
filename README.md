@@ -12,9 +12,8 @@ Final-year Computer Science (Data Science) student at PUCIT, University of the P
 ## 🚀 Featured Projects
 - **Corrective RAG (CRAG) Platform** — implementation of the Yan et al. 2024 paper with JWT auth, Redis-backed memory, and cosine-similarity grading, deployed on Vercel + Railway
 - **AI-Powered GitHub Code Review Agent** — built with LangGraph, MCP, and ChromaDB
-- **DentalScribeAI** — Whisper ASR + RAG system for dental transcription (team project)
+- **AI Grant & Scholarship Discovery Agent** — autonomous n8n system that monitors RSS feeds, scores opportunities against a student profile using Groq/Llama 3.3-70B, and sends personalized alerts and weekly digests
 - **Tajir Demand Forecasting** — Facebook Prophet + Gradient Boosting on 3M+ transactions, deployed with Streamlit
-- **WattSun (FYP)** — ESP32/PZEM-004T IoT hardware combined with a LangGraph multi-agent pipeline and LSTM forecasting for household electricity optimization in Pakistan
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/bismahhhhhh) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/bisma-m-a9055b30a) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bismamunir474@gmail.com) 
